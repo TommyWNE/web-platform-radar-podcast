@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Web Platform Radar</title>
+    <link>https://tommywne.github.io/web-platform-radar-podcast/</link>
+    <atom:link href="https://tommywne.github.io/web-platform-radar-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A monthly audio digest of new HTML, CSS and JavaScript features: what's Baseline and usable now, and what's still experimental.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 22 Nov 2026 06:48:35 GMT</lastBuildDate>
+    <itunes:author>TommyWNE</itunes:author>
+    <itunes:summary>A monthly audio digest of new HTML, CSS and JavaScript features: what's Baseline and usable now, and what's still experimental.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+
+  </channel>
+</rss>
