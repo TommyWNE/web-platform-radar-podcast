@@ -1,0 +1,149 @@
+Web Platform Radar: December 2026
+
+Welcome to Web Platform Radar, your monthly tour of what's new for front-end developers. This is the December 2026 episode, and it covers about sixty features: six you can use today, fifty-five experimental ones, plus five articles worth reading.
+
+Let's start with what you can use right now. These are Baseline features, which means they work in Chrome, Edge, Firefox and Safari. First up, CSS.
+
+Scroll-driven animations let you animate properties based on scroll or view progress, with no JavaScript needed. They're newly Baseline, so they now work in Chrome, Edge, Firefox and Safari.
+
+The media element pseudo-classes, such as playing, paused, seeking, buffering, stalled, muted and volume-locked, let you style audio and video elements based on their state. They're newly Baseline in all four browsers.
+
+Still on features you can use today, here's JavaScript and APIs.
+
+CSS Typed OM gives you computedStyleMap and attributeStyleMap for working with styles from script. Firefox 161 completed cross-browser support, so it's now newly Baseline in all four browsers.
+
+The CSS numeric factory functions, like CSS dot px, CSS dot em and friends, create typed numeric values for you. They're newly Baseline, so they work in Chrome, Edge, Firefox and Safari.
+
+Scoped custom element registries give each shadow root its own custom element registry, so your components avoid global name clashes. They're newly Baseline in all four browsers.
+
+The WebGL extension E X T texture norm 16 adds 16-bit normalized texture formats to WebGL. It's newly Baseline, working in Chrome, Edge, Firefox and Safari.
+
+Now for the experimental side. These features are only in one or two engines, behind a flag, in an origin trial, or still a proposal. We'll begin with HTML.
+
+The install element is a control, rendered by the browser, for installing a web app. You pair it with navigator dot install. It's in Chrome and Edge 158, not yet in Safari or Firefox, and fallback content makes it safe as progressive enhancement.
+
+The headingoffset attribute adjusts heading levels in nested content. It's coming in Firefox 162, scheduled for December 8th.
+
+New section header and section footer ARIA roles act as landmark-like roles. They're also arriving in Firefox 162, scheduled for December 8th.
+
+The switch, which is a checkbox input with the switch attribute, adds a switch control to the HTML standard. That spec change was merged on November 16th.
+
+The customelementregistry global attribute lets you assign a registry declaratively, building on scoped registries. Its HTML spec change was merged on November 25th.
+
+The loading attribute on video and audio elements brings lazy loading to media. It's in Firefox 160, behind a flag.
+
+Declarative Web Push, using a link element with rel set to push, is scheduled for Firefox 162 on December 8th.
+
+The model element displays 3D objects. It's in Safari 27 on all platforms, though the spatial CSS preview is visionOS only.
+
+Next up is experimental CSS, and this month there's a lot of it.
+
+The CSS random function gives you a random value within a range, with an optional seed. It's in Chrome and Edge 156 and Firefox 161, and webstatus lists it as limited availability.
+
+margin-trim trims child margins at the container's edges. It's in Chrome and Edge 155 and behind a flag in Firefox 161 Nightly. It degrades gracefully, so you can use it today as progressive enhancement.
+
+The symbols function defines an inline, anonymous counter style. It's in Chrome and Edge 155, and it degrades gracefully, so it's fine as progressive enhancement now.
+
+text-decoration-skip-spaces lets decoration lines skip whitespace. It's also in Chrome and Edge 155, and you can use it today as progressive enhancement.
+
+The navigation-source pseudo-class styles the element that started a view transition navigation. It's in Chrome and Edge 156 and degrades gracefully in other browsers.
+
+Single-axis scroll containers, using overflow scroll clip, give you sticky containment along one axis at a time. They're in Chrome and Edge 156 and safe to use as progressive enhancement.
+
+scroll-snap-type pair snaps to one element across both axes. It's in Chrome and Edge 156, and it degrades gracefully, so you can try it today.
+
+text-decoration-inset lets you inset or extend decoration lines. It's in Chrome and Edge 157 and behind a flag in Firefox 154, and it's safe as progressive enhancement.
+
+text-overflow can now take a custom string in Chrome and Edge 157. It degrades gracefully, so you can use it today as progressive enhancement.
+
+position-visibility gains the anchor-valid and anchor-visible values in Chrome and Edge 157, with anchors-visible, plural, kept as a deprecated alias.
+
+The flow-start and flow-end alignment keywords are aliases of flex-start and flex-end for grid lanes. They're in Chrome and Edge 158 and safe to use as progressive enhancement.
+
+The highlight pseudo-element with a star argument gives every custom highlight a zero-specificity base style. It's in Chrome and Edge 158, and it degrades gracefully.
+
+object-fit and object-position now work on SVG inside object and embed elements in Chrome and Edge 158. That's safe to rely on as progressive enhancement.
+
+The display-state and resizable media features are companion queries for Window Management. They're in Chrome and Edge 155 and degrade gracefully, so you can use them today.
+
+background-clip border-area is scheduled for Firefox 162 on December 8th. It degrades gracefully, so you can use it today as progressive enhancement.
+
+The ident, inherit and random-item functions are in Firefox 162, behind flags.
+
+Firefox 161 supports nested functions inside var, attr and env.
+
+Firefox 160 adds the webkit input placeholder pseudo-element as a compatibility alias for placeholder.
+
+Cross-document view transitions have moved forward. Chrome and Safari already ship them, and Firefox joins in version 162, scheduled for December 8th. Webstatus still lists them as limited.
+
+Grid Lanes fit-tolerance, renamed from flow-tolerance, is in Safari 27.2, released October 26th. Chrome and Edge are tracking the alignment keywords, and webstatus lists grid lanes as limited.
+
+The field-content pseudo-element and safe alignment for absolutely positioned elements refine customizable select. Both are in Safari 27.2.
+
+The device-posture and viewport-segment media queries and environment variables bring support for foldable devices. They appeared behind flags in the Safari 27.1 preview on October 23rd.
+
+Spatial CSS, including spatial portal and the environment-map at-rule, has been behind a flag in Safari on visionOS 27.3 since November 16th. It's based on a draft spec.
+
+Finally for CSS, the Chrome 159 beta, scheduled for December 8th, makes AccentColor follow the effective accent-color. It also brings single-axis scroll snap, which is still pending review.
+
+Let's move on to experimental JavaScript and APIs.
+
+New HTML insertion and streaming methods, appendHTML and streamHTML plus their unsafe variants, are the successors to insertAdjacentHTML. They're in Chrome and Edge 157.
+
+HTML-in-canvas adds drawElementImage and a paint event. It's in Chrome and Edge 157 as an origin trial.
+
+The Web Install API, navigator dot install, is in Chrome and Edge 158, and it goes hand in hand with the install element from earlier.
+
+Text modules let you import a file with the type set to text. They're in Chrome and Edge 155, and webstatus lists them as limited.
+
+With retryable failed module imports, a module import that failed can be retried. That's in Chrome and Edge 156.
+
+Multiple import maps are coming in Firefox 162, scheduled for December 8th. Webstatus lists them as limited.
+
+RegExp buffer boundaries, backslash capital A and backslash lowercase z, are a stage 3 TC39 proposal. They ship in Firefox 162, scheduled for December 8th.
+
+import defer is a stage 3 TC39 proposal. It's behind a flag in Firefox 158 Nightly, and webstatus lists it as limited.
+
+Streaming request bodies come to Firefox 162, scheduled for December 8th. Chrome already ships them.
+
+The document dot parsed, document dot contentLoaded and document dot loaded promises are scheduled for Firefox 162 on December 8th.
+
+Firefox 161 adds custom clipboard formats using web MIME types, plus NavigationTransition dot to.
+
+WebTransport gets several additions, including headers, response headers, datagrams readable type, reliability, draining and anticipated streams. They're spread across Chrome and Edge 156 to 158 and Firefox 160 to 161.
+
+Web Crypto adds M L KEM, M L D S A, ChaCha20 Poly1305 and X Wing in Chrome and Edge 155. Firefox 162 adds raw-secret and raw-public support.
+
+Digital Credentials issuance is available as an origin trial in Chrome and Edge 155.
+
+Chrome and Edge add two new permissions policies: media playback while not visible, in version 155, and focus without user activation, in version 158.
+
+Window Management windowing controls are in Chrome and Edge 155.
+
+Canvas gains the s R G B linear and display P3 linear color spaces in Chrome and Edge 155. The Canvas 2D colorSpace option is behind a flag in Firefox 160.
+
+Long Animation Frames now report style and layout durations, in Chrome and Edge 157.
+
+The Sanitizer gets a javascript URLs option in the Chrome 159 beta, scheduled for December 8th. Webstatus lists the sanitizer as limited.
+
+JPEG XL is shipping in Chrome, as announced on October 6th, though webstatus still lists it as limited.
+
+Web Speech on-device recognition is in Firefox 160 on desktop.
+
+Edge versions 155 through 158 run origin trials for WebMCP, Prompt API sampling, the usermedia element, Container Timing, the Autofill Event and Declarative CSS Module Scripts.
+
+And Safari 27.2, released October 26th, brings only platform fixes for JavaScript and APIs.
+
+To wrap up, here are a few articles worth your time.
+
+Saleh Mubashar wrote Native masonry layouts with CSS grid lanes.
+
+Understanding CSS random, by Mat Marquis, goes well with the random function we covered earlier.
+
+Preethi wrote CSS timeline-scope: One Scroll, Multiple Carousels.
+
+Sara Soueidan covers the CSS caret properties and custom caret accessibility.
+
+And Bramus Van Damme introduces css-typed-om, a complete polyfill for CSS Typed OM that's tested against Web Platform Tests.
+
+That's all for the December episode of Web Platform Radar. Thanks for listening, and join us again next month for another round of what's new on the web platform.

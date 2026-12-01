@@ -1,1 +1,97 @@
-[]
+[
+  {
+    "guid": "web-platform-radar-2026-12-01",
+    "date": "2026-12-01",
+    "title": "Web Platform Radar: December 2026",
+    "pubDate": "2026-12-01T02:12:44.831Z",
+    "audio": "episodes/2026-12-01.mp3",
+    "bytes": 9169797,
+    "durationSeconds": 764,
+    "transcript": "episodes/2026-12-01.txt",
+    "summary": "New HTML, CSS and JavaScript features for December 2026: 6 usable now, 55 experimental.",
+    "notes": [
+      {
+        "heading": "Usable now",
+        "items": [
+          "CSS: Scroll-driven animations (Baseline newly available, 2026-10-27)",
+          "CSS: Media element pseudo-classes (Baseline newly available, 2026-11-19)",
+          "JavaScript & APIs: CSS Typed OM (Baseline newly available, 2026-11-24)",
+          "JavaScript & APIs: CSS numeric factory functions (Baseline newly available, 2026-11-24)",
+          "JavaScript & APIs: Scoped custom element registries (Baseline newly available, 2026-10-27)",
+          "JavaScript & APIs: WebGL EXT_texture_norm16 (Baseline newly available, 2026-10-27)"
+        ]
+      },
+      {
+        "heading": "Experimental",
+        "items": [
+          "HTML: <install> element (Edge/Chrome 158 · not in Safari/Firefox · PE-safe, fallback content)",
+          "HTML: headingoffset attribute (Firefox 162, scheduled 2026-12-08 · not on webstatus.dev yet)",
+          "HTML: sectionheader/sectionfooter ARIA roles (Firefox 162, scheduled 2026-12-08 · not on webstatus.dev yet)",
+          "HTML: <input type=checkbox switch> (HTML spec change merged 2026-11-16)",
+          "HTML: customelementregistry global attribute (HTML spec change merged 2026-11-25)",
+          "HTML: loading on <video>/<audio> (Firefox 160, behind flag · not on webstatus.dev yet)",
+          "HTML: Declarative Web Push <link rel=\"push\"> (Firefox 162, scheduled 2026-12-08 · not on webstatus.dev yet)",
+          "HTML: <model> element (Safari 27 all platforms · not on webstatus.dev yet)",
+          "CSS: random() (Chrome/Edge 156 · Firefox 161 · webstatus: limited)",
+          "CSS: margin-trim (Edge/Chrome 155 · Firefox 161 Nightly flag · PE-safe)",
+          "CSS: symbols() (Edge/Chrome 155 · PE-safe)",
+          "CSS: text-decoration-skip-spaces (Edge/Chrome 155 · PE-safe)",
+          "CSS: :navigation-source (Edge/Chrome 156 · PE-safe)",
+          "CSS: Single-axis scroll containers (overflow: scroll clip) (Edge/Chrome 156 · PE-safe)",
+          "CSS: scroll-snap-type: pair (Edge/Chrome 156 · PE-safe)",
+          "CSS: text-decoration-inset (Edge/Chrome 157 · Firefox 154 flag · PE-safe)",
+          "CSS: text-overflow custom string (Edge/Chrome 157 · PE-safe)",
+          "CSS: position-visibility: anchor-valid / anchor-visible (Edge/Chrome 157; `anchors-visible` deprecated alias)",
+          "CSS: flow-start / flow-end alignment keywords (Edge/Chrome 158 · PE-safe · not on webstatus.dev yet)",
+          "CSS: ::highlight(*) (Edge/Chrome 158 · PE-safe · not on webstatus.dev yet)",
+          "CSS: object-fit/object-position on SVG in <object>/<embed> (Edge/Chrome 158 · PE-safe)",
+          "CSS: display-state and resizable media features (Edge/Chrome 155 · PE-safe · not on webstatus.dev yet)",
+          "CSS: background-clip: border-area (Firefox 162, scheduled 2026-12-08 · PE-safe)",
+          "CSS: ident(), inherit(), random-item() (Firefox 162 flags · not on webstatus.dev yet except `random-item`)",
+          "CSS: Nested functions in var()/attr()/env() (Firefox 161 · not on webstatus.dev yet)",
+          "CSS: ::-webkit-input-placeholder alias (Firefox 160)",
+          "CSS: Cross-document view transitions (Firefox 162 scheduled 2026-12-08 · webstatus: limited; Chrome and Safari already ship)",
+          "CSS: Grid Lanes fit-tolerance (Safari 27.2, released 2026-10-26 · Chrome/Edge track alignment keywords · webstatus `grid-lanes`: limited)",
+          "CSS: ::field-content, safe alignment for abspos (Safari 27.2)",
+          "CSS: device-posture and viewport-segment media queries/env vars (Safari 27.1 preview flags, 2026-10-23)",
+          "CSS: Spatial CSS (spatial: portal, @environment-map) (Safari visionOS 27.3 flag, 2026-11-16 · draft css-spatial-1)",
+          "CSS: Chrome 159 beta, scheduled 2026-12-08:",
+          "JavaScript & APIs: HTML insertion/streaming methods (`appendHTML()`, `streamHTML()` and unsafe variants; Edge/Chrome 157)",
+          "JavaScript & APIs: HTML-in-canvas (Edge/Chrome 157 · origin trial)",
+          "JavaScript & APIs: Web Install API navigator.install() (Edge/Chrome 158)",
+          "JavaScript & APIs: Text modules import … with { type: \"text\" } (Edge/Chrome 155 · webstatus: limited)",
+          "JavaScript & APIs: Retryable failed module imports (Edge/Chrome 156)",
+          "JavaScript & APIs: Multiple import maps (Firefox 162, scheduled 2026-12-08 · webstatus: limited)",
+          "JavaScript & APIs: RegExp buffer boundaries \\A, \\z (Firefox 162, scheduled 2026-12-08 · TC39 Stage 3)",
+          "JavaScript & APIs: import defer (Firefox 158 Nightly flag · TC39 Stage 3 · webstatus: limited)",
+          "JavaScript & APIs: Streaming request bodies (Firefox 162, scheduled 2026-12-08; Chrome ships)",
+          "JavaScript & APIs: document.parsed/contentLoaded/loaded promises (Firefox 162, scheduled 2026-12-08 · not on webstatus.dev yet)",
+          "JavaScript & APIs: Clipboard custom formats (\"web …\" MIME) and NavigationTransition.to (Firefox 161)",
+          "JavaScript & APIs: WebTransport additions (`headers`, `responseHeaders`, `datagramsReadableType`, `reliability`, `draining`, anticipated streams; Chrome/Edge 156–158, Firefox 160–161)",
+          "JavaScript & APIs: Web Crypto ML-KEM/ML-DSA/ChaCha20-Poly1305/X-Wing (Edge/Chrome 155; Firefox `raw-secret`/`raw-public` in 162)",
+          "JavaScript & APIs: Digital Credentials issuance (Edge/Chrome 155; origin trial)",
+          "JavaScript & APIs: Permissions policies media-playback-while-not-visible (155) and focus-without-user-activation (158) (Edge/Chrome)",
+          "JavaScript & APIs: Window Management windowing controls (Edge/Chrome 155)",
+          "JavaScript & APIs: Canvas srgb-linear/display-p3-linear (Edge/Chrome 155)",
+          "JavaScript & APIs: Long Animation Frames style/layout durations (Edge/Chrome 157)",
+          "JavaScript & APIs: Sanitizer javascriptURLs option (Chrome 159 beta, scheduled 2026-12-08 · webstatus `sanitizer`: limited)",
+          "JavaScript & APIs: JPEG XL (Chrome shipping, announced 2026-10-06 · webstatus: limited)",
+          "JavaScript & APIs: Web Speech on-device recognition (Firefox 160 desktop)",
+          "JavaScript & APIs: Origin trials (Edge 155–158):",
+          "JavaScript & APIs: Safari 27.2 (2026-10-26):"
+        ]
+      },
+      {
+        "heading": "Worth a look",
+        "items": [
+          "“Native masonry layouts with CSS grid lanes” by Saleh Mubashar",
+          "“Understanding CSS random()” by Mat Marquis",
+          "“CSS timeline-scope: One Scroll, Multiple Carousels” by Preethi",
+          "“The CSS caret-* properties and custom caret accessibility” by Sara Soueidan",
+          "“Introducing css-typed-om, a complete and WPT-tested polyfill for CSS Typed OM” by Bramus Van Damme"
+        ]
+      }
+    ],
+    "scriptSource": "llm"
+  }
+]
